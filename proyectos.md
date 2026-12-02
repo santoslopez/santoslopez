@@ -62,7 +62,7 @@
 
 ---
 <div align="center" style="background-color: blue; color: white; padding: 10px;">
-  <p>© 2025 - Santos López | Todos los derechos reservados</p>
+  <p>© 2026 - Santos López</p>
 </div>
 
 

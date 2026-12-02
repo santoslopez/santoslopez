@@ -46,7 +46,7 @@
 <!--- He adquirido experiencia en programación a través de cursos como: [Introduction to HTML5](https://es.coursera.org/learn/html), [CS50: Introduction to Computer Science](https://pll.harvard.edu/course/cs50-introduction-computer-science), [CS50’s Introduction to Databases with SQL](https://pll.harvard.edu/course/cs50s-introduction-databases-sql), [CS50's Web Programming with Python and JavaScript](https://pll.harvard.edu/course/cs50s-web-programming-python-and-javascript), [Web Applications Php](https://coursera.org/learn/web-applications-php), etc.-->
 ---
 <div align="center" style="background-color: blue; color: white; padding: 10px;">
-  <p>© 2025 - Santos López | Todos los derechos reservados</p>
+  <p>© 2026 - Santos López</p>
 </div>
 
 

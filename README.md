@@ -39,6 +39,7 @@
   - **Maestría en Tecnologías de la Información** *(Magna Cum Laude)*  
     - Postgrado en Base de Datos 2024 
     - Postgrado en Sistemas de Información 2023
+    En proceso de graduación.
   - **Ingeniería de Sistemas Informática y Ciencias de la Computación**  
 - **[Fundación Kinal](https://www.kinal.org.gt)**
   - **Perito en Informática**
@@ -81,7 +82,7 @@
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=santoslopez&show_icons=true&locale=en&layout=compact&langs_count=15" alt="Estadísticas de lenguajes de programación de Santos López" /></p>
 -->
 <div align="center" style="background-color: blue; color: white; padding: 10px;">
-  <p>© 2025 - Santos López | Todos los derechos reservados</p>
+  <p>© 2026 - Santos López</p>
 </div>
 
 Regresar a <a href="https://github.com/santoslopez">inicio</a>
