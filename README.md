@@ -29,7 +29,7 @@
 [![committers.top badge](https://user-badge.committers.top/guatemala/santoslopez.svg)](https://user-badge.committers.top/guatemala/santoslopez)
 ## 😀 ¡Hola!
 
-- Soy Santos López, un apasionado del desarrollo de software con experiencia en proyectos personales. He trabajado con tecnologías como Python, PHP, Java, Flask y bases de datos relacionales como SQL Server, MySQL, PostgreSQL, Azure y SQLite. Me motiva enfrentar nuevos desafíos, aprender de manera continua y contribuir con soluciones innovadoras a proyectos tecnológicos.
+- Soy Santos, ingeniero de sistemas y desarrollador de software.
 
 ### Educación  
 - **[Academia Europea](https://academiaeuropea.com/)**
@@ -40,8 +40,6 @@
     - Postgrado en Base de Datos 2024 
     - Postgrado en Sistemas de Información 2023
   - **Ingeniería de Sistemas Informática y Ciencias de la Computación**  
-    *En proceso de aprobar un curso pendiente para formalizar el título de Maestría y Ingeniería.*
-
 - **[Fundación Kinal](https://www.kinal.org.gt)**
   - **Perito en Informática**
 
@@ -78,10 +76,10 @@
 
 ---
 
-#### 📄 Recursos adicionales
+<!--#### 📄 Recursos adicionales
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=santoslopez&show_icons=true&locale=en&layout=compact&langs_count=15" alt="Estadísticas de lenguajes de programación de Santos López" /></p>
-
+-->
 <div align="center" style="background-color: blue; color: white; padding: 10px;">
   <p>© 2025 - Santos López | Todos los derechos reservados</p>
 </div>
